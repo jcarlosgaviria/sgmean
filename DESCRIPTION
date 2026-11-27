@@ -2,7 +2,7 @@ Package: sgmean
 Type: Package
 Title: Proportional Trimmed Mean
 Version: 0.2.0
-Date: 2026-10-24
+Date: 2026-11-27
 Authors@R: person("Juan C.", "Gaviria-Chaverra",
     email = "jcarlos.gaviria@udea.edu.co",
     role = c("aut", "cre"),
@@ -15,9 +15,11 @@ Description: Computes a proportional trimmed mean that resolves the
     syntactically identical to mean(..., trim), and compatible with
     the 'Statgraphics' implementation. The package also provides
     standard errors, confidence intervals and Yuen-type one-sample,
-    paired and two-sample t tests for trimmed means, a robust effect
+    paired and two-sample t tests for trimmed means (following
+    Yuen (1974) <doi:10.1093/biomet/61.1.165>), a robust effect
     size, a truncation diagnostic, and descriptive statistics
-    (winsorized mean and sigma, Hyndman-Fan quantiles, biweight scale,
+    (winsorized mean and sigma, quantiles following Hyndman and Fan
+    (1996) <doi:10.1080/00031305.1996.10473566>, biweight scale,
     skewness, kurtosis). See Gaviria Chaverra (2026)
     <doi:10.32614/CRAN.package.sgmean>.
 License: MIT + file LICENSE

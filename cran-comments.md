@@ -19,10 +19,20 @@ the new version adds functions that build on it:
 ## Test environments
 
 * local Windows 10 x64, R 4.5.3 (ucrt)
+* win-builder, R-devel (2026-11-17 r90926 ucrt)
 
 ## R CMD check results
 
-0 errors | 0 warnings | 0 notes
+0 errors | 0 warnings | 1 note
+
+* Local check: the only NOTE is "Skipping checking math rendering:
+  package 'V8' unavailable". It only reports that the optional package
+  'V8' is not installed on my machine; it does not concern the package.
+* win-builder (R-devel): 1 NOTE, from "checking CRAN incoming
+  feasibility". It lists the maintainer and flags as possibly misspelled
+  the words 'Hyndman' and 'Yuen' (surnames of authors cited in the
+  Description) and 'winsorized' (a standard statistical term). All three
+  are spelled correctly.
 
 ## Reverse dependencies
 
