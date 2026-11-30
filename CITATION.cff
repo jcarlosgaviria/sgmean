@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "sgmean: Proportional Trimmed Mean"
+doi: 10.5281/zenodo.24628947
+license: MIT
+repository-code: "https://github.com/jcarlosgaviria/sgmean"
+url: "https://CRAN.R-project.org/package=sgmean"
+authors:
+  - family-names: Gaviria-Chaverra
+    given-names: "Juan C."
+    orcid: "https://orcid.org/0009-0008-9403-416X"
+    affiliation: "Universidad de Antioquia"
+    email: jcarlos.gaviria@udea.edu.co
