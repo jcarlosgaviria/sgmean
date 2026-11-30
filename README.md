@@ -13,18 +13,21 @@ endorsed by Statgraphics.
 
 ## Installation
 
-The version on CRAN is 0.1.2 (the function `sgmean()` only). The
-development version on GitHub is 0.2.0 and adds inference, diagnostics
-and descriptive statistics (see below); it will reach CRAN later.
+Install the released version from CRAN:
 
 ``` r
-# CRAN version (0.1.2)
 install.packages("sgmean")
+```
 
-# Development version (0.2.0)
+or the development version from GitHub:
+
+``` r
 # install.packages("remotes")
 remotes::install_github("jcarlosgaviria/sgmean")
 ```
+
+The CRAN version is 0.2.0. It adds inference, diagnostics and
+descriptive statistics to `sgmean()` (see below).
 
 ## Usage
 
@@ -40,7 +43,7 @@ sgmean(x, trim = 0.05)
 mean(x, trim = 0.05)
 ```
 
-## New in 0.2.0 (GitHub version)
+## New in 0.2.0
 
 ``` r
 x <- c(850, 920, 980, 1050, 1120, 1180, 1250, 1320, 1400, 1480, 1550,
@@ -88,6 +91,18 @@ The same methods are available in Python: [sgmean on
 PyPI](https://pypi.org/project/sgmean/) and [sgmean-python on
 GitHub](https://github.com/jcarlosgaviria/sgmean-python). The two
 packages share reference values in their test suites.
+
+## Citation
+
+If you use `sgmean` in your work, please cite it. In R,
+`citation("sgmean")` gives the reference for the installed version.
+Releases are archived on Zenodo; the DOI below represents all versions
+and always resolves to the latest one:
+
+Gaviria-Chaverra, J. C. (2026). *sgmean: Proportional Trimmed Mean*. R
+package. Zenodo. <https://doi.org/10.5281/zenodo.24628947>
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24628947.svg)](https://doi.org/10.5281/zenodo.24628947)
 
 ## Author
 
